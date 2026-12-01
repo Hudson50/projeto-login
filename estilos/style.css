@@ -63,3 +63,49 @@ div#formulario h1 {
 div#formulario p {
     font-size: 0.8em;
 }
+
+form div.campo {
+    width: 100%;
+    height: 40px;
+}
+
+form input[type=submit] {
+    display: block;
+    font-size: 1em;
+    width: 100%;
+    height: 40px;
+    background-color: #49a09d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form input[type=submit]:hover {
+    background-color: #2a5c5a;
+    cursor: pointer;
+}
+
+form a.botao {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    font-size: 1em;
+    width: 100%;
+    height: 40px;
+    padding-top: 8px;
+    margin-top: 5px;
+    background-color: white;
+    color: #2a5c5a;
+    border: 1px solid #49a09d;
+    border-radius: 5px;
+}
+
+form a.botao:hover {
+    background-color: #89dad7;
+    cursor: pointer;
+}
+
+form a.botao i {
+    font-size: 0.9em;
+}
